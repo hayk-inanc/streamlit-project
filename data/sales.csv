@@ -1,0 +1,11 @@
+order_id,order_date,region,city,manager,category,subcategory,product_name,customer_age,customer_gender,quantity,unit_price,discount,revenue,cost,profit,returned,payment_type
+1001,2025-01-02,North,New York,Alice,Electronics,Laptop,ThinkBook,29,Male,1,1200,0.10,1080,900,180,No,Card
+1002,2025-01-03,West,Los Angeles,Bob,Electronics,Phone,iPhone,35,Female,2,950,0.05,1805,1500,305,No,Cash
+1003,2025-01-04,South,Miami,Carol,Furniture,Chair,Office Chair,41,Male,4,180,0.00,720,520,200,No,Card
+1004,2025-01-05,East,Boston,Alice,Electronics,Tablet,iPad,31,Female,1,750,0.10,675,500,175,Yes,Card
+1005,2025-01-06,North,Chicago,David,Furniture,Desk,Standing Desk,45,Male,1,620,0.15,527,400,127,No,Transfer
+1006,2025-01-08,West,Seattle,Bob,Accessories,Keyboard,Mechanical Keyboard,27,Female,3,110,0.05,313.5,180,133.5,No,Card
+1007,2025-01-10,South,Dallas,Carol,Electronics,Laptop,Dell XPS,38,Male,1,1800,0.12,1584,1300,284,No,Cash
+1008,2025-01-11,East,Atlanta,Alice,Accessories,Mouse,Wireless Mouse,22,Female,5,40,0.00,200,110,90,No,Card
+1009,2025-01-13,North,Denver,David,Electronics,Phone,Google Pixel,33,Male,2,820,0.08,1508.8,1200,308.8,No,Transfer
+1010,2025-01-15,West,San Diego,Bob,Furniture,Sofa,Corner Sofa,39,Female,1,1500,0.10,1350,980,370,Yes,Card
